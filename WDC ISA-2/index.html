@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jace Henriques | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <input type="checkbox" id="theme-toggle" hidden>
+
+    <div class="wrapper">
+        
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-h">Jace </span><span class="logo-j">Henriques</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="btn-contact">Contact</a></li>
+                
+                <li>
+                    <label for="theme-toggle" class="theme-switch-btn">
+                        <i class="fa-solid fa-sun sun-icon"></i>
+                        <i class="fa-solid fa-moon moon-icon"></i>
+                    </label>
+                </li>
+            </ul>
+        </nav>
+
+        <header id="home" class="hero">
+            <div class="hero-content fade-in">
+                <div class="image-container">
+                    <img src="Jace Formal Suit.jpg" alt="Jace Henriques" class="profile-img">
+                </div>
+                <h1><span class="highlight">Jace</span> Henriques</h1>
+                <h2>Aspiring AI Engineer & Software Developer</h2>
+                <p>Building intelligent systems and modern web applications with a focus on clean code and robust architecture.</p>
+                <a href="#skills" class="btn-primary">View My Work <i class="fa-solid fa-arrow-down"></i></a>
+            </div>
+        </header>
+
+        <section id="skills" class="section">
+            <div class="section-title slide-up">
+                <h2>Technical Proficiency</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="skills-container slide-up">
+                <div class="skill-box">
+                    <div class="skill-info">
+                        <span><i class="fa-brands fa-python skill-icon"></i> Python</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress python-progress"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-box">
+                    <div class="skill-info">
+                        <span><i class="fa-solid fa-server skill-icon"></i> Django</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress django-progress"></div>
+                    </div>
+                </div>
+
+                <div class="skill-box">
+                    <div class="skill-info">
+                        <span><i class="fa-solid fa-c skill-icon"></i> C Programming</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress c-progress"></div>
+                    </div>
+                </div>
+
+                <div class="skill-box">
+                    <div class="skill-info">
+                        <span><i class="fa-brands fa-java skill-icon"></i> Java</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress java-progress"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section bg-alt">
+            <div class="section-title slide-up">
+                <h2>Project Repositories</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="project-grid slide-up">
+                
+                <a href="https://github.com/jace1395/draftdairy" target="_blank" class="project-card">
+                    <div class="project-content">
+                        <h3>DraftDairy 🤝</h3>
+                        <p>A collaborative team effort from me and my friends focusing on structured data management.</p>
+                        <span class="repo-link"><i class="fa-brands fa-github"></i> View Repository</span>
+                    </div>
+                </a>
+
+                <a href="https://github.com/jace1395/Amche-Goa" target="_blank" class="project-card">
+                    <div class="project-content">
+                        <h3>Amche Goa 🤖</h3>
+                        <p>A Progressive Web Application (PWA) that integrates Artificial Intelligence for civic reporting.</p>
+                        <span class="repo-link"><i class="fa-brands fa-github"></i> View Repository</span>
+                    </div>
+                </a>
+
+                <a href="https://github.com/jace1395/whatsapp-bot" target="_blank" class="project-card">
+                    <div class="project-content">
+                        <h3>WhatsApp Bot 💬</h3>
+                        <p>An automated bot designed to handle messaging and tasks efficiently via WhatsApp.</p>
+                        <span class="repo-link"><i class="fa-brands fa-github"></i> View Repository</span>
+                    </div>
+                </a>
+
+                <a href="https://github.com/jace1395/selenium-form-pdf" target="_blank" class="project-card">
+                    <div class="project-content">
+                        <h3>Selenium Form PDF 📄</h3>
+                        <p>An automation script using Selenium for efficient form filling and PDF generation.</p>
+                        <span class="repo-link"><i class="fa-brands fa-github"></i> View Repository</span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <footer id="contact" class="footer">
+            <div class="footer-content fade-in">
+                <h2>Get In Touch</h2>
+                <p>Feel free to reach out for collaborations, discussions on AI, or project inquiries.</p>
+                <div class="social-links">
+                    <a href="mailto:jacehenriques07@gmail.com" class="social-btn email">
+                        <i class="fa-solid fa-envelope"></i> Email Me
+                    </a>
+                    <a href="https://github.com/jace1395" target="_blank" class="social-btn github">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/jace-cadwy-henriques/" target="_blank" class="social-btn linkedin">
+                        <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Jace Henriques. Designed with HTML & CSS.</p>
+            </div>
+        </footer>
+
+    </div>
+</body>
+</html>
